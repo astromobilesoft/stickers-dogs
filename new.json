@@ -3,6 +3,25 @@
   "ios_app_store_link": "",
   "sticker_packs": [
     {
+      "identifier":"christmasas1",
+      "name":"Christmas 2",
+      "animated_sticker_pack":true,
+      "sound_sticker_pack":true,         
+      "stickers":"8"
+    },
+    {
+      "identifier": "christmas",
+      "name": "Pack Christmas (1)",
+      "animated_sticker_pack": false,
+      "stickers": "20"
+    },
+    {
+      "identifier": "christmas2",
+      "name": "Pack Christmas (2)",
+      "animated_sticker_pack": false,
+      "stickers": "15"
+    },
+    {
       "identifier": "dogs15",
       "name": "Dogs 15",
       "animated_sticker_pack": false,
@@ -187,18 +206,6 @@
       "name": "Grinch Dog",
       "animated_sticker_pack": true,
       "stickers": "7"
-    },
-    {
-      "identifier": "christmas",
-      "name": "Pack Christmas (1)",
-      "animated_sticker_pack": false,
-      "stickers": "20"
-    },
-    {
-      "identifier": "christmas2",
-      "name": "Pack Christmas (2)",
-      "animated_sticker_pack": false,
-      "stickers": "15"
     },
     {
       "identifier": "haopup",
