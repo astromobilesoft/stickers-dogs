@@ -3,6 +3,13 @@
   "ios_app_store_link": "",
   "sticker_packs": [
     {
+      "identifier":"dogsas1",
+      "name":"Dogs Sound (1)",
+      "animated_sticker_pack":true,
+      "sound_sticker_pack":true,         
+      "stickers":"6"
+    },      
+    {
       "identifier":"christmasas1",
       "name":"Christmas 2",
       "animated_sticker_pack":true,
